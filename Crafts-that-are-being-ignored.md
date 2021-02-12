@@ -121,7 +121,6 @@ Reforge a Rare item with new random modifiers, including a Lightning modifier. L
 Reforge the links between sockets on an item, linking three sockets  
 Reforge the links between sockets on an item, linking four sockets  
 Reforge the links between sockets on an item, linking five sockets  
-Reforge the links between sockets on an item, linking six sockets  
 Reforge a Normal or Magic item as a Rare item with random modifiers, including a Chaos modifier  
 Reforge a Rare item with new random modifiers, including a Chaos modifier  
 Reforge a Rare item with new random modifiers, including a Chaos modifier. Chaos modifiers are more common  
