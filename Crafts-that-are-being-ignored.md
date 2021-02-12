@@ -81,9 +81,6 @@ Change a Gem into another Gem, carrying over experience and quality if possible
 Change a Map into another of the same tier, prioritising Maps that you have not yet completed  
 Sacrifice a Map for multiple Maps one tier lower  
 Sacrifice a Corrupted Map. Create a new Corrupted Map of the same tier and rarity.  
-Set a new Implicit modifier on a Cobalt, Crimson, Viridian or Prismatic Jewel  
-Set a new Implicit modifier on an Abyss Jewel or Timeless Jewel  
-Set a new Implicit modifier on a Cluster Jewel  
 Enchant a non-Unique Map with "Has an additional modifier from Zana's crafting bench at random"  
 Enchant a non-Unique Map with "Map doesn't consume Sextant charges"  
 Enchant a non-Unique Map with "Map has a Vaal Side Area"  
@@ -111,7 +108,6 @@ Split a Scarab into two Scarabs of lower rarity
 Change an Offering to the Goddess into a Tribute to the Goddess  
 Change an Offering to the Goddess into a Gift to the Goddess  
 Change an Offering to the Goddess into a Dedication to the Goddess  
-Synthesise an item, giving random Synthesised implicits. Cannot be used on Unique, Influenced, Synthesised or Fractured items  
 Reforge a Normal or Magic item as a Rare item with random modifiers, including a Defence modifier  
 Reforge a Rare item with new random modifiers, including a Defence modifier  
 Reforge a Rare item with new random modifiers, including a Defence modifier. Defence modifiers are more common  
