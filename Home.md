@@ -1,5 +1,5 @@
 # Plans
- - [ ] Non Codeblock => Non Color formatting - so Discord highlights text on search
+ - [x] ~~Non Codeblock => Non Color formatting - so Discord highlights text on search~~
  - [ ] Settings page
    - [ ] pick your own hotkeys
    - [ ] move monitor selection here
@@ -9,8 +9,8 @@
      - Note: output message will still be english
 
  - [ ] Small tutorial wizard on first launch (and button to show it again)
- - [ ] checkbox for Custom message box, 
-   - so you dont have to delete it if you just want to not show it right now
+ - [x] ~~checkbox for Custom message box,~~ 
+   - ~~so you dont have to delete it if you just want to not show it right now~~
  
  - [ ] make the UI look good, colors and shit  
 
