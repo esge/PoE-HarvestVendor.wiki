@@ -1,4 +1,5 @@
 # Plans
+ - [ ] Non Codeblock => Non Color formatting - so Discord highlights text on search
  - [ ] Settings page
    - [ ] pick your own hotkeys
    - [ ] move monitor selection here
