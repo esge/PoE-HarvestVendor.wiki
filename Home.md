@@ -1,8 +1,8 @@
 # Plans
  - [x] ~~Non Codeblock => Non Color formatting - so Discord highlights text on search~~
- - [ ] Settings page
-   - [ ] pick your own hotkeys
-   - [ ] move monitor selection here
+ - [x] ~~Settings page~~
+   - [x] ~~pick your own hotkeys~~
+   - [x] ~~move monitor selection here~~
    - [ ] Look into multiple language support
      - for UI
      - for ingame (no promises)
