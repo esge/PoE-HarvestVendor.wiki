@@ -7,7 +7,7 @@
   - [ ] Small tutorial wizard on first launch (and button to show it again)
 
 ## Next nobody knows update / Things to look into and consider
-  - [ ] Making rows a little more compact (32 chars is max that fits in a row in search results)
+  - [ ] Making rows a little more compact (32 chars is max that fits in a row in search results when using monospace)
     - longest craft name now 41 (without formatting, count, lvl or prices)
     - shortest 12
 
