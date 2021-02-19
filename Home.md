@@ -12,7 +12,9 @@
       - looks like about the same when not using codeblock
     - longest craft name now 40 (without formatting, count, lvl or prices)
     - shortest 11
-
+    - even at really cut down formatting + count + lvl (not including price text), it will eat 11 chars
+    - as it stands 90 out of 138 crafts are longer than 21 chars
+    - i dont believe its reasonably possible to shorten crafts that much without compromising readability for the average player
 
   - [ ] Look into multiple language support
     - for UI
