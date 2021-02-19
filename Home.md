@@ -1,20 +1,31 @@
 # Plans
- - [x] ~~Non Codeblock => Non Color formatting - so Discord highlights text on search~~
- - [x] ~~Settings page~~
-   - [x] ~~pick your own hotkeys~~
-   - [x] ~~move monitor selection here~~
-   - [ ] Look into multiple language support
-     - for UI
-     - for ingame (no promises)
-     - Note: output message will still be english
 
- - [ ] Small tutorial wizard on first launch (and button to show it again)
- - [x] ~~checkbox for Custom message box,~~ 
-   - ~~so you dont have to delete it if you just want to not show it right now~~
+## Next minor update
+  - [ ] Don't show < > if there is no price set
+
+## Next major update
+  - [ ] Small tutorial wizard on first launch (and button to show it again)
+
+## Next nobody knows update / Things to look into and consider
+  - [ ] Making rows a little more compact (32 chars is max that fits in a row in search results)
+    - longest craft name now 41 (without formatting, count, lvl or prices)
+    - shortest 12
+
+
+  - [ ] Look into multiple language support
+    - for UI
+    - for ingame (no promises)
+    - Note: output message will still be english
  
  - [ ] make the UI look good, colors and shit  
 
 ***
+ - [x] ~~checkbox for Custom message box,~~ 
+   - ~~so you dont have to delete it if you just want to not show it right now~~
+ - [x] ~~Non Codeblock => Non Color formatting - so Discord highlights text on search~~
+ - [x] ~~Settings page~~
+   - [x] ~~pick your own hotkeys~~
+   - [x] ~~move monitor selection here~~
  - [x] ~~Change checkboxes to buttons that clear that row~~  
  - [x] ~~divorce level from the craft string so i can group all crafts that are lvl 76+~~ 
  - [x] ~~local price storage~~  
