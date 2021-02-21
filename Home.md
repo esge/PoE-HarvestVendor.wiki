@@ -1,20 +1,22 @@
 # Plans
 
 ## Next minor update
-  - [ ] Don't show < > if there is no price set
+ - [ ] Add Randomise Critical mod values to parsing
+ - [ ] Add to UI - a Sum of prices of crafts loaded in (if they have price set)
+ - [ ] Move "Add from last area" next to "Add crafts"
 
 ## Next major update
-  - [ ] Small tutorial wizard on first launch (and button to show it again)
+ 
 
 ## Next nobody knows update / Things to look into and consider
-  - [ ] Making rows a little more compact 
+  - [X] Making rows a little more compact 
     - 32 chars is max that fits in a row in search results when using monospace
       - looks like about the same when not using codeblock
     - longest craft name now 40 (without formatting, count, lvl or prices)
     - shortest 11
     - even at really cut down formatting + count + lvl (not including price text), it will eat 11 chars
     - as it stands 90 out of 138 crafts are longer than 21 chars
-    - i dont believe its reasonably possible to shorten crafts that much without compromising readability for the average player
+    - **CONCLUSION: i dont believe its reasonably possible to shorten crafts that much without compromising readability for the average player**
 
   - [ ] Look into multiple language support
     - for UI
@@ -24,6 +26,8 @@
  - [ ] make the UI look good, colors and shit  
 
 ***
+ - [x] ~~Small tutorial wizard on first launch (and button to show it again)~~
+ - [x] ~~Don't show < > if there is no price set~~
  - [x] ~~checkbox for Custom message box,~~ 
    - ~~so you dont have to delete it if you just want to not show it right now~~
  - [x] ~~Non Codeblock => Non Color formatting - so Discord highlights text on search~~
