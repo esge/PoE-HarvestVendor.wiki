@@ -1,9 +1,8 @@
 # Plans
 
 ## Next minor update
- - [ ] Add Randomise Critical mod values to parsing
  - [ ] Add to UI - a Sum of prices of crafts loaded in (if they have price set)
- - [ ] Move "Add from last area" next to "Add crafts"
+ - [x] ~~Move "Add from last area" next to "Add crafts"~~
 
 ## Next major update
  
