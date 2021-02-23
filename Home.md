@@ -5,7 +5,15 @@
  - [x] ~~Move "Add from last area" next to "Add crafts"~~
 
 ## Next major update
- 
+ - [ ] Logging
+    - Log sold crafts in some way
+    - Will record craft as sold if you hold shift while clicking delete
+    - will log it in a csv format
+    - wont log lvl of the craft
+    - possible format:
+        date;time;selected league;craft;price
+
+
 
 ## Next nobody knows update / Things to look into and consider
   - [X] ~~Making rows a little more compact~~ 
