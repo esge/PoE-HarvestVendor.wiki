@@ -10,6 +10,7 @@
     - Will record craft as sold if you hold shift while clicking delete
     - will log it in a csv format
     - wont log lvl of the craft
+    - if the count is more than 1, shift click delete button will reduce count by 1 and log it
     - possible format:
         date;time;selected league;craft;price
 
