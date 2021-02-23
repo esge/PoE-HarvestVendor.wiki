@@ -16,6 +16,10 @@
 
 
 ## Next nobody knows update / Things to look into and consider
+  - [ ] WTB section
+    - freetype or set options ?
+    - count worth it? how often will ppl WTB more than 1 of the same?
+
   - [X] ~~Making rows a little more compact~~ 
     - ~~32 chars is max that fits in a row in search results when using monospace~~
       - ~~looks like about the same when not using codeblock~~
