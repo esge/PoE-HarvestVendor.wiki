@@ -1,18 +1,10 @@
 # Plans
 
 ## Next minor update
- - [ ] Add to UI - a Sum of prices of crafts loaded in (if they have price set)
- - [x] ~~Move "Add from last area" next to "Add crafts"~~
+
 
 ## Next major update
- - [ ] Logging
-    - Log sold crafts in some way
-    - Will record craft as sold if you hold shift while clicking delete
-    - will log it in a csv format
-    - wont log lvl of the craft
-    - if the count is more than 1, shift click delete button will reduce count by 1 and log it
-    - possible format:
-        date;time;selected league;craft;price
+
 
 
 
@@ -38,6 +30,16 @@
  - [ ] make the UI look good, colors and shit  
 
 ***
+ - [x] ~~Logging~~
+    - ~~Log sold crafts in some way~~
+    - ~~Will record craft as sold if you hold shift while clicking delete~~
+    - ~~will log it in a csv format~~
+    - ~~wont log lvl of the craft~~
+    - ~~if the count is more than 1, shift click delete button will reduce count by 1 and log it~~
+    - ~~possible format:~~
+       ~~date;time;selected league;craft;price~~
+ - [x] ~~Add to UI - a Sum of prices of crafts loaded in (if they have price set)~~
+ - [x] ~~Move "Add from last area" next to "Add crafts"~~
  - [x] ~~Small tutorial wizard on first launch (and button to show it again)~~
  - [x] ~~Don't show < > if there is no price set~~
  - [x] ~~checkbox for Custom message box,~~ 
