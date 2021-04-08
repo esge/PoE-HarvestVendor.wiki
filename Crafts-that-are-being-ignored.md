@@ -1,12 +1,3 @@
-Reforge a Normal or Magic item as a Rare item with random modifiers, including a Caster modifier  
-Reforge a Rare item with new random modifiers, including a Caster modifier  
-Reforge a Rare item with new random modifiers, including a Caster modifier. Caster modifiers are more common  
-Reforge a Normal or Magic item as a Rare item with random modifiers, including a Physical modifier  
-Reforge a Rare item with new random modifiers, including a Physical modifier  
-Reforge a Rare item with new random modifiers, including a Physical modifier. Physical modifiers are more common  
-Reforge a Normal or Magic item as a Rare item with random modifiers, including a Fire modifier  
-Reforge a Rare item with new random modifiers, including a Fire modifier  
-Reforge a Rare item with new random modifiers, including a Fire modifier. Fire modifiers are more common  
 Reforge the number of sockets on an item 10 times, using the outcome with the greatest number of sockets  
 Reforge the links between sockets on an item 10 times, using the outcome with the greatest number of linked sockets  
 Reforge the colours of sockets on an item 10 times, using the outcome with the greatest number of less-common socket colours  
@@ -41,8 +32,6 @@ Sacrifice a Map. Add a free Infused Rampage craft to your Map device
 Sacrifice a Map. Add a free Infused Ambush craft to your Map device  
 Sacrifice a Map. Add a free Infused Harbinger craft to your Map device  
 Sacrifice a Map. Add a free Infused Perandus craft to your Map device  
-Reforge a Rare item, being much less likely to receive the same modifier types  
-Reforge a Rare item, being much more likely to receive the same modifier types  
 Sacrifice a Map to gain 3 Alva Atlas Missions based on its colour  
 Sacrifice a Map to gain 3 Niko Atlas Missions based on its colour  
 Sacrifice a Map to gain 3 Einhar Atlas Missions based on its colour  
@@ -61,28 +50,15 @@ Sacrifice a Map to create a random Scarab based on its colour
 Sacrifice a Tier 14 Map or higher to create a random Elder Guardian-occupied Map  
 Sacrifice a Tier 14 Map or higher to create a random Shaper Guardian-occupied Map  
 Sacrifice a Tier 14 Map or higher to create a random Unique Synthesis Map  
-Reforge a Normal or Magic item as a Rare item with random modifiers, including an Attack modifier  
-Reforge a Rare item with new random modifiers, including an Attack modifier  
-Reforge a Rare item with new random modifiers, including an Attack modifier. Attack modifiers are more common  
-Reforge a Normal or Magic item as a Rare item with random modifiers, including a Life modifier  
-Reforge a Rare item with new random modifiers, including a Life modifier  
-Reforge a Rare item with new random modifiers, including a Life modifier. Life modifiers are more common  
 Set an item to three sockets  
 Set an item to four sockets  
 Set an item to five sockets  
 Set an item to six sockets  
-Reforge a Normal or Magic item as a Rare item with random modifiers, including a Cold modifier  
-Reforge a Rare item with new random modifiers, including a Cold modifier  
-Reforge a Rare item with new random modifiers, including a Cold modifier. Cold modifiers are more common  
-Reforge a Normal or Magic item as a Rare item with random modifiers, including a Speed modifier  
-Reforge a Rare item with new random modifiers, including a Speed modifier  
-Reforge a Rare item with new random modifiers, including a Speed modifier. Speed modifiers are more common  
 Change a Gem into another Gem, carrying over experience and quality if possible  
 Change a Map into another of the same tier, prioritising Maps that you have not yet completed  
 Sacrifice a Map for multiple Maps one tier lower  
 Sacrifice a Corrupted Map. Create a new Corrupted Map of the same tier and rarity.  
 Enchant a non-Unique Map with "Has an additional modifier from Zana's crafting bench at random"  
-Enchant a non-Unique Map with "Map doesn't consume Sextant charges"  
 Enchant a non-Unique Map with "Map has a Vaal Side Area"  
 Enchant a non-Unique Map with "Map boss is surrounded by Tormented Spirits"  
 Exchange 10 Chaos Orbs for an Exalted Orb  
@@ -109,17 +85,6 @@ Change an Offering to the Goddess into a Tribute to the Goddess
 Change an Offering to the Goddess into a Gift to the Goddess  
 Change an Offering to the Goddess into a Dedication to the Goddess  
 Reforge a Normal or Magic item as a Rare item with random modifiers, including a Defence modifier  
-Reforge a Rare item with new random modifiers, including a Defence modifier  
-Reforge a Rare item with new random modifiers, including a Defence modifier. Defence modifiers are more common  
-Reforge a Normal or Magic item as a Rare item with random modifiers, including a Lightning modifier  
-Reforge a Rare item with new random modifiers, including a Lightning modifier  
-Reforge a Rare item with new random modifiers, including a Lightning modifier. Lightning modifiers are more common  
-Reforge the links between sockets on an item, linking three sockets  
-Reforge the links between sockets on an item, linking four sockets  
-Reforge the links between sockets on an item, linking five sockets  
-Reforge a Normal or Magic item as a Rare item with random modifiers, including a Chaos modifier  
-Reforge a Rare item with new random modifiers, including a Chaos modifier  
-Reforge a Rare item with new random modifiers, including a Chaos modifier. Chaos modifiers are more common  
 Change a Unique item into another random Unique item  
 Change a Unique into a random Unique Weapon  
 Change a Unique into a random Unique Armour  
@@ -133,9 +98,6 @@ Sacrifice a stack of Divination Cards for that many different Divination Cards
 Change a Sacrifice or Mortal Fragment into another random Fragment of that type  
 Change a Shaper Fragment into another random Shaper Fragment  
 Change an Elder Fragment into another random Elder Fragment of that type  
-Reforge a Normal or Magic item as a Rare item with random modifiers, including a Critical modifier  
-Reforge a Rare item with new random modifiers, including a Critical modifier  
-Reforge a Rare item with new random modifiers, including a Critical modifier. Critical modifiers are more common  
 Upgrade a Magic item to a Rare item, adding two random modifiers  
 Upgrade a Magic item to a Rare item, adding three random modifiers  
 Upgrade a Magic item to a Rare item, adding four random modifiers  
