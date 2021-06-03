@@ -84,7 +84,6 @@ Split a Scarab into two Scarabs of lower rarity
 Change an Offering to the Goddess into a Tribute to the Goddess  
 Change an Offering to the Goddess into a Gift to the Goddess  
 Change an Offering to the Goddess into a Dedication to the Goddess  
-Reforge a Normal or Magic item as a Rare item with random modifiers, including a Defence modifier  
 Change a Unique item into another random Unique item  
 Change a Unique into a random Unique Weapon  
 Change a Unique into a random Unique Armour  
